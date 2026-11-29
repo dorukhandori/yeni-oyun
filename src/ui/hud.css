@@ -947,7 +947,10 @@ body.has-fs-toggle .memory {
 
 .card-btn {
   margin-top: 14px;
-  pointer-events: auto;
+  /* Only clickable while its card is shown: the card fades with opacity, not
+     display, so an always-on button sat invisible over the screen centre and a
+     click there during play left the stop (2026-11-29). */
+  pointer-events: none;
   cursor: pointer;
   border: 1px solid rgba(150, 116, 58, 0.65);
   background: rgba(255, 246, 227, 0.92);
@@ -966,6 +969,7 @@ body.has-fs-toggle .memory {
 .card.on .card-btn {
   opacity: 1;
   transform: translateY(0);
+  pointer-events: auto;
 }
 
 .card-btn:hover {
