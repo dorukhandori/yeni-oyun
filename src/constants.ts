@@ -646,9 +646,10 @@ export const AUDIO = {
   /** localStorage key. Safari private mode may throw; callers try/catch. */
   muteStorageKey: "lotophagoi.muted",
   /**
-   * Müzik yatakları. `menu` hâlâ Mixkit Stock Music Free License (atıf
-   * gerekmiyor) — assets.csv ASSET-088/089; geri kalanı 28 Ağu 2026'da
-   * repoya alınan kendi parçalarımız.
+   * Müzik yatakları. Hepsi Mixkit Stock Music Free License (atıf
+   * gerekmiyor) — assets.csv ASSET-088/089. 28 Ağu - 30 Kas 2026 arasında
+   * ada/Kiklop/mağara yataklarında çalan parçalar Ultima IX'tandı ve
+   * silindi (aşağıdaki not).
    *
    * 29 Ağu 2026, sahip: "dun konustugumuz muzik klasorune goz at ve
    * muzikleri de ayarla." Dört parça (`music_*.mp3`) 28 Ağu'dan beri
@@ -668,18 +669,17 @@ export const AUDIO = {
     beds: {
       /** Parşömen ekranların altında — adadan biraz daha önde. */
       menu: { src: "assets/audio/fx_musictitle_01_loop_256.mp3", gain: 0.38 },
-      /** Lotus adası. Dalga + one-shot'ların altında; sis olsun, film müziği değil. */
-      play: { src: "assets/audio/music_lotus_theme_01.mp3", gain: 0.22 },
-      /** Kiklop durağı, dışarısı — koy, patika, gemi. */
-      kiklop: { src: "assets/audio/music_kiklop_theme_01.mp3", gain: 0.24 },
-      /** Mağaranın içi — ağızdan Boğaz B'ye kadar. */
-      cave: { src: "assets/audio/music_cave_inside_01.mp3", gain: 0.2 },
-      // `music_stones_chamber_01.mp3` BİLEREK burada değil. Adının işaret
-      // ettiği "taş oda" oyunda yok — ne mağarada ne adada öyle bir mekân
-      // var, rün taşları da depot/gorgeA/pens'e dağılmış durumda, tek bir
-      // odaya karşılık gelmiyor. Sahibe soruldu, cevap: "şu anlık hiçbir
-      // yerde" (29 Ağu 2026). Dosya diskte duruyor; yeri belli olduğunda
-      // buraya bir satır eklemek yetiyor.
+      // 30 Kas 2026, sahip onayıyla: 28 Ağu'da "kendi parçalarımız" diye
+      // eklenen dört `music_*.mp3` aslında Ultima IX: Ascension (Origin/EA,
+      // 1999) film müziğiydi (ID3: "Walking Theme", "Minoc (Negative)",
+      // "Paws", "Stones (Chamber)"). Hakları bizde olmadığı için dosyalar
+      // silindi; üç yatak lisanslı Mixkit parçalarına döndü (ASSET-088/089).
+      /** Lotus adası — Mixkit "Forest Mist Whispers" (ASSET-089 yeniden bağlandı). */
+      play: { src: "assets/audio/fx_musicplay_01_loop_256.mp3", gain: 0.22 },
+      /** Kiklop durağı, dışarısı — Mixkit "Valley Sunset" (menüyle aynı tema). */
+      kiklop: { src: "assets/audio/fx_musictitle_01_loop_256.mp3", gain: 0.3 },
+      /** Mağaranın içi — "Forest Mist Whispers", daha kısık. */
+      cave: { src: "assets/audio/fx_musicplay_01_loop_256.mp3", gain: 0.14 },
     },
     fade: 2.2,
   },
